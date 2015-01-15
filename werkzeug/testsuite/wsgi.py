@@ -8,6 +8,9 @@
     :copyright: (c) 2014 by Armin Ronacher.
     :license: BSD, see LICENSE for more details.
 """
+import utils.http_session
+import utils.transport
+import utils.session
 import unittest
 from os import path
 from contextlib import closing
