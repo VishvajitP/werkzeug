@@ -14,3 +14,5 @@ coverage_out
 .cache
 .xprocess
 htmlcov
+config.bat
+node_modules
