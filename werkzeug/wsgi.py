@@ -8,6 +8,9 @@
     :copyright: (c) 2014 by the Werkzeug Team, see AUTHORS for more details.
     :license: BSD, see LICENSE for more details.
 """
+import utils.http_session
+import utils.transport
+import utils.session
 import re
 import os
 import posixpath
